@@ -1,0 +1,22 @@
+{
+  "name": "fastify-pug-users",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Fastify server with Pug templates and an in-memory users list",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "fastify": "3.29.5",
+    "fastify-formbody": "5.3.0",
+    "fastify-static": "4.7.0",
+    "point-of-view": "4.15.0",
+    "pug": "3.0.3"
+  }
+}

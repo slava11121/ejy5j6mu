@@ -1,0 +1,20 @@
+extends ../layout.pug
+
+block content
+  .form-card
+    h1 Создание пользователя
+    p.subtitle Заполните данные нового пользователя.
+
+    if error
+      .alert(role='alert')= error
+
+    form(action='/users' method='POST')
+      label(for='name') Имя
+      input#name(type='text' name='name' value=user.name placeholder='Например, Иван Иванов' required)
+
+      label(for='email') Электронная почта
+      input#email(type='email' name='email' value=user.email placeholder='name@example.com' required)
+
+      .form-actions
+        button.button(type='submit') Создать пользователя
+        a.button.button-secondary(href='/users') Отмена

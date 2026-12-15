@@ -1,0 +1,27 @@
+extends ../layout.pug
+
+block content
+  .page-heading
+    div
+      h1 Пользователи
+      p.subtitle Всего пользователей: #{users.length}
+    a.button(href='/users/create') Добавить пользователя
+
+  if users.length
+    .table-wrapper
+      table
+        thead
+          tr
+            th ID
+            th Имя
+            th Электронная почта
+        tbody
+          each user in users
+            tr
+              td= user.id
+              td= user.name
+              td= user.email
+  else
+    .empty-state
+      p Пока нет пользователей.
+      a.button(href='/users/create') Создать первого пользователя
